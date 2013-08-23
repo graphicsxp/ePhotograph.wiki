@@ -41,4 +41,15 @@ Install git
 Install jdk (for netbeans)  http://stackoverflow.com/questions/14788345/how-to-install-jdk-on-ubuntulinux
 
 
+Install nodejs
 
+    sudo apt-get install python-software-properties
+    sudo add-apt-repository ppa:chris-lea/node.js
+    sudo apt-get update
+    sudo apt-get install nodejs
+
+
+Install uglify-js and uglifycss
+
+    sudo  npm install -g uglify-js
+    sudo  npm install -g uglifycss
