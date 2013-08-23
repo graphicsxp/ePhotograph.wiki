@@ -30,6 +30,8 @@ configure xdebug  (src :http://ubuntuforums.org/showthread.php?t=525257)
 
 Add the following line:
      zend_extension="/usr/lib/php5/20060613/xdebug.so"
+     xdebug.remote_enable=true
+     xdebug.remote_port="9000"
 
      sudo /etc/init.d/apache2 restart
 
