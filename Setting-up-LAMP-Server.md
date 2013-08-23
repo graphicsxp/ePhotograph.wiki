@@ -32,3 +32,13 @@ Add the following line:
      zend_extension="/usr/lib/php5/20060613/xdebug.so"
 
      sudo /etc/init.d/apache2 restart
+
+
+Install git
+
+     sudo apt-get install git
+
+Install jdk (for netbeans)  http://stackoverflow.com/questions/14788345/how-to-install-jdk-on-ubuntulinux
+
+
+
