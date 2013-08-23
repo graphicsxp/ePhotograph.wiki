@@ -23,3 +23,12 @@ install xdebug extension
 configure xdebug  (src :http://ubuntuforums.org/showthread.php?t=525257)
 
     find / -name 'xdebug.so' 2> /dev/null
+       /usr/lib/php5/20100525+lfs/xdebug.so
+
+    sudo gedit /etc/php5/apache2/php.ini
+
+
+Add the following line:
+     zend_extension="/usr/lib/php5/20060613/xdebug.so"
+
+     sudo /etc/init.d/apache2 restart
