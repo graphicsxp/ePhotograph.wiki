@@ -13,3 +13,15 @@
 ### set permissions on  /app/cache and /app/logs
 
     $ sudo chmod -R 777 app/cache app/logs
+
+### install php accelerator
+
+    apt-get install php-apc
+and add to php.ini :
+
+[APC]
+apc.enabled=1
+
+### hide php exposition 
+expose_php = Off
+
