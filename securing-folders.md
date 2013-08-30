@@ -1,0 +1,1 @@
+http://www.commentcamarche.net/contents/7-apache-les-fichiers-htaccess#proteger-un-repertoire-par-un-mot-de-passe
