@@ -1,5 +1,5 @@
 $ sudo pecl install mongo
 
-add to php.ini
+add to php.ini 
 
 extension=mongo.so
