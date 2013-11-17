@@ -14,6 +14,13 @@
 
     $ sudo chmod -R 777 app/cache app/logs
 
+The above two steps can be put into a symfony.sh script:
+
+php app/console assetic:dump --env=prod --no-debug
+php app/console cache:clear --env=prod 
+chmod -R 777 app/logs
+chmod -R 777 app/cache
+
 ### install php accelerator
 
     apt-get install php-apc
