@@ -1,6 +1,6 @@
     $ ftp dedibackup.dedibox.fr
     $ user: sd-38463
-    $ pwd: welcome1
+    $ pwd: ****
 
 backup done using:
 
