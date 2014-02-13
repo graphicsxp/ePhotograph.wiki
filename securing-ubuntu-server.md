@@ -109,3 +109,7 @@ add
 
 `order bind,hosts`
 `nospoof on`
+
+
+follow: 
+http://www.thefanclub.co.za/how-to/how-install-apache2-modsecurity-and-modevasive-ubuntu-1204-lts-server
