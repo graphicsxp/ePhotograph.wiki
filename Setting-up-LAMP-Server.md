@@ -8,6 +8,13 @@ Now check if php is working :
 
     $sudo vi /var/www/info.php
 
+<?php
+
+// Show all information, defaults to INFO_ALL
+phpinfo();
+
+?>
+
     sudo  apt-get  install  phpmyadmin
 
 install php pear extension
