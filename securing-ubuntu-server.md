@@ -1,5 +1,8 @@
 http://www.thefanclub.co.za/how-to/how-secure-ubuntu-1204-lts-server-part-1-basics
 
+and securing APACHE:
+http://www.techrepublic.com/blog/smb-technologist/secure-your-apache-server-from-ddos-slowloris-and-dns-injection-attacks/
+
 # 1. Firewall - UFW
 `sudo apt-get install ufw`
 
