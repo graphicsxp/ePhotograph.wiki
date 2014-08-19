@@ -5,7 +5,7 @@ http://www.techrepublic.com/blog/smb-technologist/secure-your-apache-server-from
 
 then limit number of apache child processes:
                `nano /etc/apache2/apache2.conf `
-change MaxClients for worker MPM and prefork MPM to 10 and 50 respectively
+change MaxClients for worker MPM and prefork MPM to 50 and 10 respectively
 
 # 1. Firewall - UFW
 `sudo apt-get install ufw`
