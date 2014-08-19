@@ -1,7 +1,11 @@
 http://www.thefanclub.co.za/how-to/how-secure-ubuntu-1204-lts-server-part-1-basics
 
-and securing APACHE:
+and securing APACHE with mod-evasive:
 http://www.techrepublic.com/blog/smb-technologist/secure-your-apache-server-from-ddos-slowloris-and-dns-injection-attacks/
+
+then limit number of apache child processes:
+               `nano /etc/apache2/apache2.conf `
+change MaxClients for worker MPM and prefork MPM to 10 and 50 respectively
 
 # 1. Firewall - UFW
 `sudo apt-get install ufw`
