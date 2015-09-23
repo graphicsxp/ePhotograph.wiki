@@ -2,6 +2,8 @@
     $ user: sd-38463
     $ pwd: ****
 
+mysql: use automysqlbackup
+
 backup done using:
 
     $ backup-manager
