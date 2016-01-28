@@ -1,0 +1,1 @@
+http://ryanfrankel.com/using-varnish-with-wordpress/
