@@ -1,17 +1,24 @@
-- copy prettystory folder to joliehistoire-dev folder
+- copy prettystory folder to joliehistoire-dev folder and to joliehistoire-prod folder
 
-- copy joliehistoire folder to jolihistoire-prod folder 
+- rename prettystory folder to prettystory-bck
 
-- point prettystory vhost to this folder
+- point prettystory vhost to joliehistoire-dev
 
-- copy database joliehistoire to joliehistoire-dev
+- rename database mariage (ou prettystory ?) to joliehistoire-dev
 
-- rename database mariage (ou prettystory ?) to joliehistoire-prod
+-copy joliehistoire-dev to joliehistoire-prod
 
-- point 
+- point folder joliehistoire-dev to new database joliehistoire-dev
 
+- point folder joliehistoire-prod to new database joliehistoire-prod
 
-- remove noindex from prettystory ( do not change robots.txt for now )
+- test
+
+- remove noindex from joliehistoire-prod 
+
+- in joliehistoire-prod database find all occurences of pretty-story.com and replace with joliehistoire.com
+
+- test
 
 - drop database jolihistoire
 
