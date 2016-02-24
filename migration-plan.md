@@ -18,6 +18,8 @@
 
 - in joliehistoire-prod database find all occurences of pretty-story.com and replace with joliehistoire.com
 
+- change supercache cache location to /var/www/joliehistoire-prod/wp-content/cache/
+
 - test
 
 - drop database jolihistoire
