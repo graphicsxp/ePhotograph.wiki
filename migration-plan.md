@@ -18,6 +18,10 @@
 
 - in joliehistoire-prod database find all occurences of pretty-story.com and replace with joliehistoire.com
 
+- change off-site url cdn in supercache to zone2.joliehistoirepho.netdna-cdn.com
+
+- purge maxcdn cache
+
 - change supercache cache location to /var/www/joliehistoire-prod/wp-content/cache/
 
 - test
