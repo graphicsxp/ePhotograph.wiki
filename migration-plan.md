@@ -25,9 +25,10 @@ UPDATE wp_options SET option_value = replace(option_value, 'http://www.joliehist
 
 - update 301 redirections in joliehistoire vhost -> done
 
-- change sitemap url in robots.txt and change disallow to allow
 
-- switch pretty-story vhost to point to joliehistoire-dev
+- switch pretty-story vhost to point to joliehistoire-dev -> done
+
+- change sitemap url in robots.txt and change disallow to allow
 
 - switch joliehistoire vhost to point to joliehistoire-prod
 
