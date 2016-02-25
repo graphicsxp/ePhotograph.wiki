@@ -23,12 +23,13 @@ UPDATE wp_posts SET post_content = replace(post_content, 'http://www.joliehistoi
 UPDATE wp_posts SET guid = replace(guid, 'http://www.joliehistoire','http://www.pretty-story');
 UPDATE wp_options SET option_value = replace(option_value, 'http://www.joliehistoire', 'http://www.pretty-story') WHERE option_name = 'home' OR option_name = 'siteurl';
 
+- update 301 redirections in joliehistoire vhost -> done
 
--change sitemap url in robots.txt and change disallow to allow
+- change sitemap url in robots.txt and change disallow to allow
 
--switch pretty-story vhost to point to joliehistoire-dev
+- switch pretty-story vhost to point to joliehistoire-dev
 
--switch joliehistoire vhost to point to joliehistoire-prod
+- switch joliehistoire vhost to point to joliehistoire-prod
 
 - change supercache cache location to /var/www/joliehistoire-prod/wp-content/cache/
 
