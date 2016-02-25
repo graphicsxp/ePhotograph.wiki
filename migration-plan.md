@@ -28,7 +28,7 @@ UPDATE wp_options SET option_value = replace(option_value, 'http://www.joliehist
 
 - switch pretty-story vhost to point to joliehistoire-dev -> done
 
-- change sitemap url in robots.txt and change disallow to allow
+- change sitemap url in robots.txt and change disallow to allow -> done
 
 - switch joliehistoire vhost to point to joliehistoire-prod
 
