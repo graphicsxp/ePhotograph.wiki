@@ -37,6 +37,8 @@ UPDATE wp_options SET option_value = replace(option_value, 'http://www.joliehist
 
 - purge maxcdn cache 
 
+- purge supercache and rebuild cache
+
 - test
 
 - drop database jolihistoire
