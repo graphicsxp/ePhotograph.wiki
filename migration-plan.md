@@ -1,22 +1,22 @@
-- copy prettystory folder to joliehistoire-dev folder and to joliehistoire-prod folder
+- copy prettystory folder to joliehistoire-dev folder and to joliehistoire-prod folder -> done
 
-- rename prettystory folder to prettystory-bck
+- rename prettystory folder to prettystory-bck -> done
+ 
+- point prettystory vhost to joliehistoire-dev  -> done
 
-- point prettystory vhost to joliehistoire-dev
+- rename database mariage (ou prettystory ?) to joliehistoire-dev  -> done
 
-- rename database mariage (ou prettystory ?) to joliehistoire-dev
+-copy joliehistoire-dev to joliehistoire-prod  -> done
 
--copy joliehistoire-dev to joliehistoire-prod
+- point folder joliehistoire-dev to new database joliehistoire-dev  -> done
 
-- point folder joliehistoire-dev to new database joliehistoire-dev
+- point folder joliehistoire-prod to new database joliehistoire-prod  -> done
 
-- point folder joliehistoire-prod to new database joliehistoire-prod
+- test  -> OK
 
-- test
+- remove noindex from joliehistoire-prod  -> done
 
-- remove noindex from joliehistoire-prod 
-
-- in joliehistoire-prod database find all occurences of pretty-story.com and replace with joliehistoire.com
+- in joliehistoire-prod database find all occurences of pretty-story.com and replace with joliehistoire.com   -> done
 
  UPDATE wp_postmeta SET meta_value = replace(meta_value,'http://www.joliehistoire','http://www.pretty-story');
 UPDATE wp_posts SET post_content = replace(post_content, 'http://www.joliehistoire', 'http://www.pretty-story');
@@ -24,18 +24,20 @@ UPDATE wp_posts SET guid = replace(guid, 'http://www.joliehistoire','http://www.
 UPDATE wp_options SET option_value = replace(option_value, 'http://www.joliehistoire', 'http://www.pretty-story') WHERE option_name = 'home' OR option_name = 'siteurl';
 
 
+-change sitemap url in robots.txt and change disallow to allow
 
+-switch pretty-story vhost to point to joliehistoire-dev
 
+-switch joliehistoire vhost to point to joliehistoire-prod
 
+- change supercache cache location to /var/www/joliehistoire-prod/wp-content/cache/
 
 - change off-site url cdn in supercache to zone2.joliehistoirepho.netdna-cdn.com
 
-- purge maxcdn cache
-
-- change supercache cache location to /var/www/joliehistoire-prod/wp-content/cache/
+- purge maxcdn cache 
 
 - test
 
 - drop database jolihistoire
 
--change sitemap url in robots.txt and change disallow to allow
+
