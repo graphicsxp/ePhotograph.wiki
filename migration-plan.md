@@ -38,3 +38,4 @@ UPDATE wp_options SET option_value = replace(option_value, 'http://www.joliehist
 
 - drop database jolihistoire
 
+-change sitemap url in robots.txt and change disallow to allow
