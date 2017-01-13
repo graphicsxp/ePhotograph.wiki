@@ -36,6 +36,8 @@ open port 443
 sudo ufw allow 443/tcp
 
 
+Bouton VOIR MON OFFRE -> change to https
+
 
 
 
