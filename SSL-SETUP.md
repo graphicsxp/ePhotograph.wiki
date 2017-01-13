@@ -15,7 +15,27 @@ Mutex  file:${APACHE_LOCK_DIR} default
 backup database
  mysqldump -u sam -pwelcome1 joliehistoiredev > backup.sql
 
+
+
+85
+down vote
+accepted
+sqldump to a text file, find/replace, re-import the sqldump.
+
+Dump the database to a text file
+mysqldump -u root -p[root_password] [database_name] > dumpfilename.sql
+
+Restore the database after you have made changes to it.
+mysql -u root -p[root_password] [database_name] < dumpfilename.sql
+
+
+
 vhost should use port 443
 
 open port 443
 sudo ufw allow 443/tcp
+
+
+
+
+
