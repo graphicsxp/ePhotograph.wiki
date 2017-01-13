@@ -12,4 +12,6 @@ SSLMutex  file:${APACHE_RUN_DIR}/ssl_mutex
 with
 Mutex  file:${APACHE_LOCK_DIR} default
 
+backup database
+ mysqldump -u sam -pwelcome1 joliehistoiredev > backup.sql
 
