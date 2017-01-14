@@ -40,6 +40,8 @@ sudo ufw allow 443/tcp
 
 ## update wp-config.php
 
+##update robots.txt
+
 ## MAXCDN
 
 Update Origin URL in Zone Configuration ! 
