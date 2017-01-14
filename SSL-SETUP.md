@@ -39,5 +39,7 @@ sudo ufw allow 443/tcp
 Bouton VOIR MON OFFRE -> change to https
 
 
+MAXCDN
 
+Update Origin URL in Zone Configuration ! 
 
