@@ -30,16 +30,17 @@ mysql -u root -p[root_password] [database_name] < dumpfilename.sql
 
 
 
-vhost should use port 443
+ ## vhost should use port 443
 
 open port 443
 sudo ufw allow 443/tcp
 
 
-Bouton VOIR MON OFFRE -> change to https
+## Bouton VOIR MON OFFRE -> change to https
 
+## update wp-config.php
 
-MAXCDN
+## MAXCDN
 
 Update Origin URL in Zone Configuration ! 
 
