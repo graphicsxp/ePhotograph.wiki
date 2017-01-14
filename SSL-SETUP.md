@@ -43,3 +43,4 @@ MAXCDN
 
 Update Origin URL in Zone Configuration ! 
 
+Add CNAME cdn to zone2
