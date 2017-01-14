@@ -52,3 +52,8 @@ Add CNAME cdn to zone2
 
 add  to vhost 👍 
 Protocols h2 http/1.1  
+
+## enable HSTS
+add to vhost
+
+Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains"
