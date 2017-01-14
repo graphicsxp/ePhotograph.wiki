@@ -47,3 +47,8 @@ sudo ufw allow 443/tcp
 Update Origin URL in Zone Configuration ! 
 
 Add CNAME cdn to zone2
+
+## enable http2 
+
+add  to vhost 👍 
+Protocols h2 http/1.1  
