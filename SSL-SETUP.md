@@ -69,4 +69,10 @@ SSLHonorCipherOrder on
 SSLCipherSuite "ECDH+AESGCM:DH+AESGCM:ECDH+AES256:DH+AES256:ECDH+AES128:DH+AES:RSA+AESGCM:RSA+AES:!aNULL:!MD5:!DSS"
 
 
+outside <virtualhost>
+SSLStaplingCache shmcb:/tmp/stapling_cache(128000)
+inside <virtualhost>
+SSLUseStapling on
+
+
 ## update OCP URL !!!!!
