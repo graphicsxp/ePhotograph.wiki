@@ -1,0 +1,1 @@
+https://www.tecmint.com/sync-two-apache-websites-using-rsync/
