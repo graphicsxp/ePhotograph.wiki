@@ -1,1 +1,1 @@
-https://www.binarytides.com/setup-apache-php-fpm-mod-proxy-fcgi-ubuntu/
+https://www.vincentliefooghe.net/content/configuration-apache-24-php-fpm
