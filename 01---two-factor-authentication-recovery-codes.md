@@ -13,12 +13,12 @@ GRAVELINES
 
 STRASBOURG
 
-`Your new secret key is: IGYVT5XBHKWMRJ5GJFLKIBBAFI`
-`Your verification code is 550072`
+`Your new secret key is: H6WWYKXVUHRGIYHRB6SUIAWCGE`
+`Your verification code is 520984`
 `Your emergency scratch codes are:`
-  `64725973`
-  `54785522`
-  `93715056`
-  `62355233`
-  `15450511`
+  `56267330`
+  `39248253`
+  `38080501`
+  `99428639`
+  `89430513`
 
