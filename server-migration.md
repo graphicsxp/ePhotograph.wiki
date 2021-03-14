@@ -1,1 +1,0 @@
-http://eggsonbread.com/2010/01/28/move-ubuntu-to-another-computer-in-3-simple-steps/
